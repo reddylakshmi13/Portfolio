@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="Pamidi Reddy Lakshmi – Power BI Developer & Data Analyst. Premium portfolio showcasing dashboards, DAX, Star Schema, and data analytics projects.">
+<meta name="keywords" content="Power BI Developer, Data Analyst, DAX, Portfolio, Reddy Lakshmi, Data Visualization">
+<meta name="author" content="Pamidi Reddy Lakshmi">
+<meta property="og:title" content="Pamidi Reddy Lakshmi – Power BI Developer">
+<meta property="og:description" content="Power BI Developer & Data Analyst Portfolio">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a0a1a">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://reddylakshmi13.github.io/portfolio">
+<title>Pamidi Reddy Lakshmi – Power BI Developer & Data Analyst</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#06060e;
+  --surface:rgba(255,255,255,0.04);
+  --glass:rgba(255,255,255,0.06);
+  --glass-border:rgba(255,255,255,0.08);
+  --glass-hover:rgba(255,255,255,0.10);
+  --text:#e8e8f0;
+  --text-muted:#9898b0;
+  --accent:#6c5ce7;
+  --accent2:#00cec9;
+  --accent3:#fd79a8;
+  --gradient:linear-gradient(135deg,#6c5ce7,#00cec9);
+  --gradient2:linear-gradient(135deg,#fd79a8,#6c5ce7);
+  --radius:16px;
+  --radius-sm:10px;
+  --shadow:0 8px 32px rgba(0,0,0,0.4);
+  --transition:0.4s cubic-bezier(0.25,0.46,0.45,0.94);
+  --font:'Segoe UI',system-ui,-apple-system,sans-serif
+}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:var(--font);
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.7;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased
+}
+::selection{background:var(--accent);color:#fff}
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:var(--accent);border-radius:3px}
+#particles-canvas{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:radial-gradient(ellipse at 20% 50%,rgba(108,92,231,0.08),transparent 60%),radial-gradient(ellipse at 80% 20%,rgba(0,206,201,0.05),transparent 50%);z-index:0;pointer-events:none}
+.page{position:relative;z-index:1}
+.container{max-width:1140px;margin:0 auto;padding:0 24px}
+section{padding:100px 0;position:relative}
+.section-label{
+  display:inline-block;
+  font-size:0.75rem;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  background:var(--gradient);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  background-clip:text;
+  font-weight:700;
+  margin-bottom:8px
+}
+.section-title{
+  font-size:clamp(1.75rem,4vw,2.75rem);
+  font-weight:800;
+  margin-bottom:16px;
+  line-height:1.2
+}
+.section-subtitle{color:var(--text-muted);font-size:1.05rem;max-width:600px;margin-bottom:48px}
+/* Nav */
+nav{
+  position:fixed;top:0;left:0;width:100%;z-index:1000;
+  padding:16px 0;
+  transition:var(--transition)
+}
+nav.scrolled{background:rgba(6,6,14,0.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--glass-border);padding:10px 0}
+.nav-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  max-width:1140px;margin:0 auto;padding:0 24px
+}
+.nav-logo{
+  font-size:1.2rem;font-weight:800;
+  background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text
+}
+.nav-links{display:flex;gap:8px;list-style:none}
+.nav-links a{
+  color:var(--text-muted);text-decoration:none;font-size:0.85rem;
+  padding:8px 16px;border-radius:100px;transition:var(--transition);
+  position:relative;font-weight:500
+}
+.nav-links a:hover,.nav-links a.active{color:var(--text);background:var(--glass)}
+.nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.nav-toggle span{width:24px;height:2px;background:var(--text);border-radius:2px;transition:var(--transition)}
+.nav-toggle.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+.nav-toggle.open span:nth-child(2){opacity:0}
+.nav-toggle.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+/* Hero */
+.hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  position:relative;
+  padding-top:80px
+}
+.hero-content{position:relative;z-index:2}
+.hero-inner{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+@media(max-width:992px){.hero-inner{grid-template-columns:1fr}}
+.hero-visual{position:relative;display:flex;align-items:center;justify-content:center;min-height:300px}
+.hero-visual svg{width:100%;max-width:480px;height:auto;filter:drop-shadow(0 0 40px rgba(108,92,231,0.15))}
+.hero-visual .glow-ring{position:absolute;width:380px;height:380px;border-radius:50%;border:1px solid rgba(108,92,231,0.08);animation:spin-slow 30s linear infinite;top:50%;left:50%;transform:translate(-50%,-50%)}
+.hero-visual .glow-ring:nth-child(2){width:280px;height:280px;animation-direction:reverse;animation-duration:20s;border-color:rgba(0,206,201,0.06)}
+@keyframes spin-slow{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--glass);border:1px solid var(--glass-border);
+  border-radius:100px;padding:6px 18px 6px 6px;
+  font-size:0.8rem;color:var(--text-muted);margin-bottom:24px
+}
+.hero-badge-dot{
+  width:8px;height:8px;border-radius:50%;
+  background:var(--accent2);animation:pulse-dot 2s infinite
+}
+@keyframes pulse-dot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.5;transform:scale(0.8)}}
+.hero h1{
+  font-size:clamp(2.2rem,6vw,4rem);
+  font-weight:800;
+  line-height:1.1;
+  margin-bottom:16px
+}
+.hero h1 .gradient-text{
+  background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text
+}
+.hero .typing-wrap{
+  font-size:clamp(1.1rem,2.5vw,1.5rem);
+  color:var(--text-muted);
+  margin-bottom:24px;
+  min-height:2em
+}
+.hero .typing-wrap .cursor{display:inline-block;width:2px;height:1.2em;background:var(--accent2);margin-left:2px;vertical-align:text-bottom;animation:blink 0.8s step-end infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+.hero p{
+  color:var(--text-muted);font-size:1.05rem;max-width:580px;margin-bottom:32px
+}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:14px 32px;border-radius:100px;font-weight:600;
+  font-size:0.9rem;text-decoration:none;cursor:pointer;
+  border:none;transition:var(--transition);position:relative;overflow:hidden
+}
+.btn-primary{
+  background:var(--gradient);color:#fff;
+  box-shadow:0 4px 20px rgba(108,92,231,0.3)
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(108,92,231,0.4)}
+.btn-secondary{
+  background:var(--glass);color:var(--text);
+  border:1px solid var(--glass-border)
+}
+.btn-secondary:hover{background:var(--glass-hover);transform:translateY(-2px)}
+.hero-stats{
+  display:flex;gap:48px;margin-top:48px;
+  flex-wrap:wrap
+}
+.hero-stat{}
+.hero-stat-value{
+  font-size:2rem;font-weight:800;
+  background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text
+}
+.hero-stat-label{font-size:0.8rem;color:var(--text-muted);margin-top:2px}
+/* Scroll indicator */
+.scroll-indicator{
+  position:absolute;bottom:40px;left:50%;transform:translateX(-50%);
+  display:flex;flex-direction:column;align-items:center;gap:8px;
+  color:var(--text-muted);font-size:0.7rem;letter-spacing:2px;
+  animation:float-down 2s ease-in-out infinite
+}
+.scroll-indicator .mouse{width:24px;height:38px;border:2px solid var(--text-muted);border-radius:12px;position:relative}
+.scroll-indicator .mouse::after{content:'';position:absolute;top:6px;left:50%;transform:translateX(-50%);width:3px;height:8px;background:var(--accent2);border-radius:2px;animation:scroll-wheel 1.5s ease-in-out infinite}
+@keyframes scroll-wheel{0%{transform:translateX(-50%) translateY(0);opacity:1}100%{transform:translateX(-50%) translateY(12px);opacity:0}}
+@keyframes float-down{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(6px)}}
+/* Glass Card */
+.glass-card{
+  background:var(--glass);
+  border:1px solid var(--glass-border);
+  border-radius:var(--radius);
+  padding:32px;
+  backdrop-filter:blur(16px);
+  -webkit-backdrop-filter:blur(16px);
+  transition:var(--transition)
+}
+.glass-card:hover{
+  background:var(--glass-hover);
+  border-color:rgba(108,92,231,0.2);
+  transform:translateY(-4px);
+  box-shadow:var(--shadow)
+}
+/* About */
+.about-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center
+}
+.about-text p{margin-bottom:16px;color:var(--text-muted)}
+.about-counters{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.counter-card{
+  background:var(--glass);border:1px solid var(--glass-border);
+  border-radius:var(--radius-sm);padding:24px;text-align:center;
+  transition:var(--transition)
+}
+.counter-card:hover{background:var(--glass-hover);transform:translateY(-2px)}
+.counter-number{font-size:2rem;font-weight:800;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.counter-label{font-size:0.8rem;color:var(--text-muted);margin-top:4px}
+/* Skills */
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.skill-group{}
+.skill-group-title{
+  font-size:0.85rem;font-weight:700;margin-bottom:16px;
+  color:var(--accent2);text-transform:uppercase;letter-spacing:1px
+}
+.skill-tags{display:flex;flex-wrap:wrap;gap:8px}
+.skill-tag{
+  background:rgba(108,92,231,0.12);
+  border:1px solid rgba(108,92,231,0.15);
+  border-radius:100px;padding:8px 18px;
+  font-size:0.8rem;color:var(--text);
+  transition:var(--transition);cursor:default
+}
+.skill-tag:hover{background:rgba(108,92,231,0.25);transform:translateY(-2px);border-color:rgba(108,92,231,0.3)}
+/* Experience */
+.timeline{position:relative;padding-left:32px}
+.timeline::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--gradient);border-radius:1px}
+.timeline-item{position:relative;margin-bottom:40px;padding-left:32px}
+.timeline-item::before{content:'';position:absolute;left:-7px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.timeline-date{font-size:0.8rem;color:var(--accent2);font-weight:600;margin-bottom:4px}
+.timeline-title{font-size:1.15rem;font-weight:700;margin-bottom:2px}
+.timeline-company{color:var(--text-muted);font-size:0.9rem;margin-bottom:12px}
+.timeline-desc{color:var(--text-muted);font-size:0.9rem}
+.timeline-desc li{margin-bottom:6px;list-style:none;position:relative;padding-left:20px}
+.timeline-desc li::before{content:'▸';position:absolute;left:0;color:var(--accent)}
+/* Projects */
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:24px}
+.project-card{
+  position:relative;overflow:hidden
+}
+.project-card .project-icon{
+  font-size:1.8rem;margin-bottom:12px
+}
+.project-card h3{font-size:1.1rem;font-weight:700;margin-bottom:8px}
+.project-card .project-tech{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.project-card .project-tech span{
+  font-size:0.7rem;padding:4px 12px;border-radius:100px;
+  background:rgba(0,206,201,0.1);color:var(--accent2);border:1px solid rgba(0,206,201,0.15)
+}
+.project-card p{color:var(--text-muted);font-size:0.9rem;margin-bottom:16px}
+.project-link{
+  color:var(--accent);text-decoration:none;font-size:0.85rem;font-weight:600;
+  display:inline-flex;align-items:center;gap:6px;transition:var(--transition)
+}
+.project-link:hover{gap:12px;color:var(--accent2)}
+/* Education */
+.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.edu-card{}
+.edu-card .edu-degree{font-size:1.05rem;font-weight:700;margin-bottom:4px}
+.edu-card .edu-school{color:var(--accent2);font-size:0.85rem;font-weight:600}
+.edu-card .edu-detail{color:var(--text-muted);font-size:0.85rem;margin-top:4px}
+.edu-card .edu-year{color:var(--text-muted);font-size:0.8rem;margin-top:2px}
+/* Certifications */
+.certs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.cert-card{padding:20px 24px;display:flex;align-items:center;gap:14px}
+.cert-card .cert-icon{font-size:1.3rem;flex-shrink:0}
+.cert-card .cert-title{font-size:0.9rem;font-weight:600;margin-bottom:2px}
+.cert-card .cert-by{font-size:0.8rem;color:var(--text-muted)}
+/* Achievements */
+.achievements-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
+.achievement-card{display:flex;gap:16px;padding:24px}
+.achievement-card .ach-icon{font-size:1.5rem;flex-shrink:0;margin-top:2px}
+.achievement-card p{color:var(--text-muted);font-size:0.9rem}
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.contact-info{display:flex;flex-direction:column;gap:20px}
+.contact-item{
+  display:flex;align-items:center;gap:16px;
+  padding:16px 20px;background:var(--glass);border:1px solid var(--glass-border);
+  border-radius:var(--radius-sm);transition:var(--transition);text-decoration:none;color:var(--text)
+}
+.contact-item:hover{background:var(--glass-hover);transform:translateX(4px)}
+.contact-item .ci-icon{font-size:1.2rem;width:40px;height:40px;display:flex;align-items:center;justify-content:center;background:rgba(108,92,231,0.12);border-radius:10px;flex-shrink:0}
+.contact-item .ci-label{font-size:0.75rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px}
+.contact-item .ci-value{font-size:0.9rem;font-weight:600}
+.contact-form{display:flex;flex-direction:column;gap:16px}
+.contact-form input,.contact-form textarea{
+  width:100%;padding:14px 18px;background:var(--glass);
+  border:1px solid var(--glass-border);border-radius:var(--radius-sm);
+  color:var(--text);font-family:var(--font);font-size:0.9rem;
+  transition:var(--transition);outline:none
+}
+.contact-form input:focus,.contact-form textarea:focus{border-color:var(--accent);background:rgba(108,92,231,0.06)}
+.contact-form textarea{min-height:120px;resize:vertical}
+.contact-form .btn{align-self:flex-start}
+/* Resume */
+.resume-wrapper{max-width:820px;margin:0 auto}
+.resume-doc{
+  background:rgba(255,255,255,0.04);
+  border:1px solid var(--glass-border);
+  border-radius:var(--radius);
+  padding:48px 56px;
+  font-size:0.9rem;
+  line-height:1.65;
+  color:#d0d0e0;
+  margin-bottom:24px
+}
+.resume-doc h3{font-size:1.4rem;font-weight:800;letter-spacing:1px;margin-bottom:4px;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.resume-contact-line{font-size:0.8rem;color:var(--text-muted);margin-bottom:20px;display:flex;flex-wrap:wrap;gap:4px}
+.resume-contact-line a{color:var(--accent2);text-decoration:none}
+.resume-contact-line a:hover{text-decoration:underline}
+.rsep{color:rgba(255,255,255,0.15);margin:0 6px}
+.resume-section{margin-bottom:18px}
+.resume-section-title{
+  font-size:0.8rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;
+  color:var(--accent2);border-bottom:1px solid rgba(0,206,201,0.2);padding-bottom:4px;margin-bottom:8px
+}
+.resume-skills-list{display:flex;flex-direction:column;gap:4px}
+.resume-skill-group{font-size:0.85rem}
+.resume-skill-group strong{color:#e0e0f0}
+.resume-entry{margin-bottom:10px}
+.resume-entry-header{font-weight:700;font-size:0.9rem;color:#e0e0f0}
+.resume-entry-sub{font-size:0.8rem;color:var(--accent2);margin-bottom:4px}
+.resume-entry-date{font-size:0.8rem;color:var(--text-muted);margin-bottom:4px}
+.resume-doc ul{margin:4px 0 6px;padding-left:18px}
+.resume-doc ul li{margin-bottom:4px;color:#c0c0d0;font-size:0.85rem}
+.resume-doc ul li::marker{color:var(--accent2)}
+.resume-footer{text-align:center;font-size:0.75rem;color:var(--text-muted);margin-top:16px;border-top:1px solid var(--glass-border);padding-top:16px}
+.resume-actions{display:flex;justify-content:center;gap:12px}
+@media(max-width:768px){
+  .resume-doc{padding:24px 20px}
+  .resume-contact-line{font-size:0.75rem}
+}
+
+/* Footer */
+footer{
+  padding:40px 0;border-top:1px solid var(--glass-border);
+  text-align:center;color:var(--text-muted);font-size:0.85rem
+}
+/* Reveal */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 0.8s ease,transform 0.8s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-delay-1{transition-delay:0.1s}
+.reveal-delay-2{transition-delay:0.2s}
+.reveal-delay-3{transition-delay:0.3s}
+.reveal-delay-4{transition-delay:0.4s}
+/* Responsive */
+@media(max-width:992px){
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+  .edu-grid{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  section{padding:64px 0}
+  .nav-links{display:none;position:absolute;top:100%;left:0;width:100%;background:rgba(6,6,14,0.95);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);flex-direction:column;padding:16px 24px;border-bottom:1px solid var(--glass-border)}
+  .nav-links.open{display:flex}
+  .nav-toggle{display:flex}
+  .hero h1{font-size:clamp(1.8rem,8vw,2.6rem)}
+  .hero-stats{gap:24px}
+  .hero-stat-value{font-size:1.5rem}
+  .projects-grid{grid-template-columns:1fr}
+  .skills-grid{grid-template-columns:1fr}
+  .certs-grid{grid-template-columns:1fr}
+  .achievements-grid{grid-template-columns:1fr}
+  .hero-actions{flex-direction:column}
+  .btn{width:100%;justify-content:center}
+  .scroll-indicator{display:none}
+  .timeline{padding-left:20px}
+  .timeline-item{padding-left:20px}
+}
+@media(max-width:480px){
+  .container{padding:0 16px}
+  .glass-card{padding:20px}
+  .counter-card{padding:16px}
+  .counter-number{font-size:1.5rem}
+}
+/* Fade-in animation for initial load */
+@keyframes fadeInUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+.hero-content>*{animation:fadeInUp 0.8s ease forwards;opacity:0}
+.hero-content>*:nth-child(1){animation-delay:0.1s}
+.hero-content>*:nth-child(2){animation-delay:0.2s}
+.hero-content>*:nth-child(3){animation-delay:0.3s}
+.hero-content>*:nth-child(4){animation-delay:0.4s}
+.hero-content>*:nth-child(5){animation-delay:0.5s}
+.hero-content>*:nth-child(6){animation-delay:0.6s}
+/* Skill bar hover pulse */
+.skill-tag{position:relative;overflow:hidden}
+.skill-tag::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(108,92,231,0.08),transparent);transform:translateX(-100%);transition:0.6s}
+.skill-tag:hover::after{transform:translateX(100%)}
+/* Project card gradient overlay on hover */
+.project-card::before{content:'';position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(135deg,rgba(108,92,231,0.05),transparent);opacity:0;transition:var(--transition);pointer-events:none;border-radius:var(--radius)}
+.project-card:hover::before{opacity:1}
+</style>
+</head>
+<body>
+<canvas id="particles-canvas"></canvas>
+<div class="overlay"></div>
+
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">RL</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks" role="menubar">
+      <li role="none"><a href="#hero" role="menuitem" class="active">Home</a></li>
+      <li role="none"><a href="#about" role="menuitem">About</a></li>
+      <li role="none"><a href="#skills" role="menuitem">Skills</a></li>
+      <li role="none"><a href="#experience" role="menuitem">Experience</a></li>
+      <li role="none"><a href="#projects" role="menuitem">Projects</a></li>
+      <li role="none"><a href="#education" role="menuitem">Education</a></li>
+      <li role="none"><a href="#certifications" role="menuitem">Certs</a></li>
+      <li role="none"><a href="#achievements" role="menuitem">Achievements</a></li>
+      <li role="none"><a href="#resume" role="menuitem">Resume</a></li>
+      <li role="none"><a href="#contact" role="menuitem">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="page">
+<!-- Hero -->
+<section id="hero" class="hero" aria-label="Hero section">
+  <div class="container hero-content">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-badge"><span class="hero-badge-dot"></span> Available for BI Developer roles</div>
+        <h1>Hi, I'm <span class="gradient-text">Pamidi Reddy Lakshmi</span></h1>
+        <div class="typing-wrap">
+          <span id="typingText"></span><span class="cursor"></span>
+        </div>
+        <p>Power BI Developer & Data Analyst with production-grade traineeship experience in DAX, Star Schema modelling, and interactive dashboard development. Ready to drive data-informed decisions.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects ↓</a>
+          <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><div class="hero-stat-value"><span class="counter" data-target="3">0</span>+</div><div class="hero-stat-label">Production Dashboards</div></div>
+          <div class="hero-stat"><div class="hero-stat-value"><span class="counter" data-target="15">0</span>+</div><div class="hero-stat-label">DAX Measures</div></div>
+          <div class="hero-stat"><div class="hero-stat-value"><span class="counter" data-target="8.81">0</span> CGPA</div><div class="hero-stat-label">B.Tech CSE (AI & ML)</div></div>
+          <div class="hero-stat"><div class="hero-stat-value"><span class="counter" data-target="27">0</span>+</div><div class="hero-stat-label">Power BI Sessions</div></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="glow-ring"></div>
+        <div class="glow-ring"></div>
+        <svg viewBox="0 0 400 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="40" y="180" width="60" height="120" rx="6" fill="url(#g1)" opacity="0.9"/>
+          <rect x="120" y="120" width="60" height="180" rx="6" fill="url(#g2)" opacity="0.85"/>
+          <rect x="200" y="70" width="60" height="230" rx="6" fill="url(#g1)" opacity="0.8"/>
+          <rect x="280" y="140" width="60" height="160" rx="6" fill="url(#g2)" opacity="0.75"/>
+          <circle cx="100" cy="60" r="36" fill="url(#g1)" opacity="0.7"/>
+          <circle cx="300" cy="40" r="24" fill="url(#g2)" opacity="0.6"/>
+          <path d="M60 220 Q120 200 180 210 Q240 220 300 190" stroke="url(#g1)" stroke-width="2.5" fill="none" opacity="0.5" stroke-linecap="round"/>
+          <path d="M60 250 Q140 230 220 245 Q300 260 340 230" stroke="url(#g2)" stroke-width="2" fill="none" opacity="0.4" stroke-linecap="round"/>
+          <rect x="50" y="290" width="300" height="20" rx="4" fill="url(#g3)" opacity="0.15"/>
+          <rect x="160" y="296" width="120" height="8" rx="4" fill="url(#g1)" opacity="0.3"/>
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6c5ce7"/><stop offset="1" stop-color="#a29bfe"/></linearGradient>
+            <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#00cec9"/><stop offset="1" stop-color="#81ecec"/></linearGradient>
+            <linearGradient id="g3" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#6c5ce7"/><stop offset="0.5" stop-color="#00cec9"/><stop offset="1" stop-color="#fd79a8"/></linearGradient>
+          </defs>
+        </svg>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator" aria-hidden="true">
+    <span>SCROLL</span>
+    <div class="mouse"></div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" aria-label="About section">
+  <div class="container">
+    <div class="section-label reveal">About Me</div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>Power BI Developer and Data Analyst with production-grade traineeship experience — DAX measures, data visualizations, Power BI Service publishing, and Star Schema modelling. Familiar with the SAP ecosystem including SAP BW integration, SAP Datasphere, SAP BDC, and Business Data Fabric.</p>
+        <p>Graduated with a B.Tech in CSE (AI & ML) with a CGPA of 8.81/10. Passionate about transforming raw data into actionable insights through compelling visual narratives and robust data models.</p>
+      </div>
+      <div class="about-counters reveal reveal-delay-2">
+        <div class="counter-card"><div class="counter-number"><span class="counter" data-target="3">0</span></div><div class="counter-label">Dashboards Published</div></div>
+        <div class="counter-card"><div class="counter-number"><span class="counter" data-target="15">0</span>+</div><div class="counter-label">DAX Measures Written</div></div>
+        <div class="counter-card"><div class="counter-number"><span class="counter" data-target="5000">0</span>+</div><div class="counter-label">Posts Analyzed</div></div>
+        <div class="counter-card"><div class="counter-number"><span class="counter" data-target="84">0</span>%</div><div class="counter-label">ML Model Accuracy</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills" aria-label="Skills section">
+  <div class="container">
+    <div class="section-label reveal">Technical Skills</div>
+    <h2 class="section-title reveal">Tools & Technologies</h2>
+    <p class="section-subtitle reveal">Core competencies across BI, data modelling, and analytics stacks</p>
+    <div class="skills-grid">
+      <div class="glass-card skill-group reveal">
+        <div class="skill-group-title">Power BI &amp; DAX</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Power BI Desktop</span>
+          <span class="skill-tag">Power BI Service</span>
+          <span class="skill-tag">DAX Measures</span>
+          <span class="skill-tag">Power Query (M)</span>
+          <span class="skill-tag">KPI Dashboards</span>
+          <span class="skill-tag">Drill-through</span>
+          <span class="skill-tag">Bookmarks</span>
+          <span class="skill-tag">Sync Slicers</span>
+          <span class="skill-tag">RLS</span>
+          <span class="skill-tag">Report Publishing</span>
+        </div>
+      </div>
+      <div class="glass-card skill-group reveal reveal-delay-1">
+        <div class="skill-group-title">Data Modelling</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Star Schema</span>
+          <span class="skill-tag">Dimensional Modelling</span>
+          <span class="skill-tag">ETL Concepts</span>
+          <span class="skill-tag">Data Cleaning</span>
+          <span class="skill-tag">Data Transformation</span>
+          <span class="skill-tag">Data Validation</span>
+        </div>
+      </div>
+      <div class="glass-card skill-group reveal reveal-delay-2">
+        <div class="skill-group-title">SAP (Familiar)</div>
+        <div class="skill-tags">
+          <span class="skill-tag">SAP BW Integration</span>
+          <span class="skill-tag">SAP Datasphere</span>
+          <span class="skill-tag">SAP BDC</span>
+          <span class="skill-tag">Business Data Fabric</span>
+        </div>
+      </div>
+      <div class="glass-card skill-group reveal reveal-delay-3">
+        <div class="skill-group-title">SQL &amp; Tools</div>
+        <div class="skill-tags">
+          <span class="skill-tag">SQL Server</span>
+          <span class="skill-tag">Advanced Excel</span>
+          <span class="skill-tag">Pivot Tables</span>
+          <span class="skill-tag">VLOOKUP</span>
+          <span class="skill-tag">Joins</span>
+          <span class="skill-tag">Aggregations</span>
+          <span class="skill-tag">Data Cleaning</span>
+        </div>
+      </div>
+      <div class="glass-card skill-group reveal reveal-delay-4">
+        <div class="skill-group-title">Python &amp; Others</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Pandas</span>
+          <span class="skill-tag">NumPy</span>
+          <span class="skill-tag">Matplotlib</span>
+          <span class="skill-tag">Scikit-learn</span>
+          <span class="skill-tag">EDA</span>
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">Jupyter Notebook</span>
+          <span class="skill-tag">AWS (AI/ML)</span>
+          <span class="skill-tag">Snowflake</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Experience -->
+<section id="experience" aria-label="Experience section">
+  <div class="container">
+    <div class="section-label reveal">Experience</div>
+    <h2 class="section-title reveal">Where I've Worked</h2>
+    <p class="section-subtitle reveal">Production-grade BI traineeship with measurable impact</p>
+    <div class="timeline reveal">
+      <div class="timeline-item">
+        <div class="timeline-date">Sep 2025 – Jan 2026</div>
+        <div class="timeline-title">Trainee Power BI Developer</div>
+        <div class="timeline-company">Kadari Tech Solutions LLP, Visakhapatnam</div>
+        <ul class="timeline-desc">
+          <li>Built 3 production dashboards (targets vs. achievement, pipeline, conversion rates), reducing manual reporting work by ~30%.</li>
+          <li>Wrote 15+ DAX measures — rolling averages, YoY comparisons, dynamic filters — enabling leadership to self-serve performance data.</li>
+          <li>Modelled data using Star Schema; cleaned and transformed datasets in Power Query ensuring data reliability for stakeholders.</li>
+          <li>Set up Role-Level Security (RLS) per user role; connected reports to SQL Server and published to Power BI Service.</li>
+          <li>Collaborated with senior stakeholders to prioritise dashboard features and align BI outputs with business goals.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" aria-label="Projects section">
+  <div class="container">
+    <div class="section-label reveal">Projects</div>
+    <h2 class="section-title reveal">Featured Work</h2>
+    <p class="section-subtitle reveal">Dashboards and analytics projects built with Power BI, DAX, and Python</p>
+    <div class="projects-grid">
+      <div class="glass-card project-card reveal">
+        <div class="project-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="4" y="18" width="6" height="10" rx="1.5" fill="url(#pg1)" opacity="0.9"/><rect x="13" y="10" width="6" height="18" rx="1.5" fill="url(#pg2)" opacity="0.85"/><rect x="22" y="6" width="6" height="22" rx="1.5" fill="url(#pg1)" opacity="0.8"/><circle cx="7" cy="8" r="3" fill="url(#pg2)" opacity="0.7"/><circle cx="25" cy="16" r="2" fill="url(#pg1)" opacity="0.6"/><defs><linearGradient id="pg1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6c5ce7"/><stop offset="1" stop-color="#a29bfe"/></linearGradient><linearGradient id="pg2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#00cec9"/><stop offset="1" stop-color="#81ecec"/></linearGradient></defs></svg>
+        </div>
+        <h3>HR Workforce Analytics Dashboard</h3>
+        <div class="project-tech"><span>Power BI</span><span>DAX</span><span>Star Schema</span><span>RLS</span></div>
+        <p>Built 10+ visuals with Star Schema and RLS, allowing HR managers to view only their department data — cut ad-hoc data requests by 40%. Defined KPI requirements with stakeholders covering headcount, attrition trends, and tenure distribution.</p>
+        <a href="https://github.com/reddylakshmi13/HR-Analytics-PowerBI" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub →</a>
+      </div>
+      <div class="glass-card project-card reveal reveal-delay-1">
+        <div class="project-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="13" stroke="url(#pg2)" stroke-width="1.5" opacity="0.6" fill="none"/><path d="M8 12 Q16 8 24 12" stroke="url(#pg1)" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.8"/><path d="M8 16 Q16 12 24 16" stroke="url(#pg2)" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M8 20 Q16 16 24 20" stroke="url(#pg1)" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.6"/><circle cx="10" cy="10" r="1.5" fill="url(#pg1)" opacity="0.9"/><circle cx="22" cy="22" r="1.5" fill="url(#pg2)" opacity="0.9"/><defs><linearGradient id="pg1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6c5ce7"/><stop offset="1" stop-color="#a29bfe"/></linearGradient><linearGradient id="pg2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#00cec9"/><stop offset="1" stop-color="#81ecec"/></linearGradient></defs></svg>
+        </div>
+        <h3>Social Media Performance Dashboard</h3>
+        <div class="project-tech"><span>Power BI</span><span>DAX</span><span>Power Query</span></div>
+        <p>Tracked 8 engagement KPIs across 3 ad campaigns using DAX week-over-week trend measures — replaced manual Excel tracker, saving ~2 hrs/week.</p>
+        <a href="https://github.com/reddylakshmi13/Social-Media-Insights-PowerBI" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub →</a>
+      </div>
+      <div class="glass-card project-card reveal reveal-delay-2">
+        <div class="project-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><ellipse cx="16" cy="18" rx="10" ry="9" stroke="url(#pg1)" stroke-width="1.3" fill="none" opacity="0.7"/><path d="M12 12 Q16 6 20 12" stroke="url(#pg2)" stroke-width="1.3" fill="none" stroke-linecap="round" opacity="0.8"/><path d="M10 20 L14 16 L18 22 L22 16" stroke="url(#pg1)" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/><circle cx="12" cy="14" r="1.2" fill="url(#pg2)" opacity="0.8"/><circle cx="20" cy="14" r="1.2" fill="url(#pg2)" opacity="0.8"/><defs><linearGradient id="pg1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6c5ce7"/><stop offset="1" stop-color="#a29bfe"/></linearGradient><linearGradient id="pg2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#00cec9"/><stop offset="1" stop-color="#81ecec"/></linearGradient></defs></svg>
+        </div>
+        <h3>Sentiment Analysis on Social Media Posts</h3>
+        <div class="project-tech"><span>Python</span><span>Pandas</span><span>Scikit-learn</span><span>TF-IDF</span></div>
+        <p>Performed EDA on 5,000+ posts, applied TF-IDF vectorisation, trained 3 classification models — best achieved 84% accuracy.</p>
+        <span class="project-link" style="color:var(--text-muted);cursor:default">Python · ML Project</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Education -->
+<section id="education" aria-label="Education section">
+  <div class="container">
+    <div class="section-label reveal">Education</div>
+    <h2 class="section-title reveal">Academic Background</h2>
+    <p class="section-subtitle reveal">Consistent academic excellence in computer science and mathematics</p>
+    <div class="edu-grid">
+      <div class="glass-card edu-card reveal">
+        <div class="edu-degree">B.Tech – CSE (AI &amp; ML)</div>
+        <div class="edu-school">Malla Reddy University, Hyderabad</div>
+        <div class="edu-detail">CGPA: 8.81/10</div>
+        <div class="edu-year">May 2025</div>
+      </div>
+      <div class="glass-card edu-card reveal reveal-delay-1">
+        <div class="edu-degree">Intermediate – MPC (12th)</div>
+        <div class="edu-school">Narayana Junior College</div>
+        <div class="edu-detail">Percentage: 95.6%</div>
+        <div class="edu-year">2021</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Certifications -->
+<section id="certifications" aria-label="Certifications section">
+  <div class="container">
+    <div class="section-label reveal">Certifications</div>
+    <h2 class="section-title reveal">Licenses &amp; Training</h2>
+    <p class="section-subtitle reveal">Continuous learning across AI, deep learning, and Power BI</p>
+    <div class="certs-grid">
+      <div class="glass-card cert-card reveal">
+        <div class="cert-icon">☁️</div>
+        <div><div class="cert-title">AWS AI/ML Internship Certificate</div><div class="cert-by">Amazon Web Services – 2023</div></div>
+      </div>
+      <div class="glass-card cert-card reveal reveal-delay-1">
+        <div class="cert-icon">🧬</div>
+        <div><div class="cert-title">Deep Learning</div><div class="cert-by">NPTEL, IIT – 2024</div></div>
+      </div>
+      <div class="glass-card cert-card reveal reveal-delay-2">
+        <div class="cert-icon">🤖</div>
+        <div><div class="cert-title">AI Foundations</div><div class="cert-by">Infosys Springboard – 2024</div></div>
+      </div>
+      <div class="glass-card cert-card reveal reveal-delay-3">
+        <div class="cert-icon">📈</div>
+        <div><div class="cert-title">Power BI Course (27+ sessions, ongoing)</div><div class="cert-by">Frontline Media</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Achievements -->
+<section id="achievements" aria-label="Achievements section">
+  <div class="container">
+    <div class="section-label reveal">Achievements</div>
+    <h2 class="section-title reveal">Milestones &amp; Highlights</h2>
+    <p class="section-subtitle reveal">Key accomplishments showcasing drive and technical capability</p>
+    <div class="achievements-grid">
+      <div class="glass-card achievement-card reveal">
+        <div class="ach-icon">📦</div>
+        <p>Published 2 end-to-end Power BI portfolio dashboards on GitHub showcasing dashboard development and data visualization skills.</p>
+      </div>
+      <div class="glass-card achievement-card reveal reveal-delay-1">
+        <div class="ach-icon">🎓</div>
+        <p>Completed 27+ structured Power BI sessions covering Time Intelligence, DAX measures, and Star Schema modelling.</p>
+      </div>
+      <div class="glass-card achievement-card reveal reveal-delay-2">
+        <div class="ach-icon">⭐</div>
+        <p>CGPA 8.81/10 throughout B.Tech CSE (AI & ML) · 95.6% in Intermediate (MPC) — consistent academic performance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Resume -->
+<section id="resume" aria-label="Resume section">
+  <div class="container">
+    <div class="section-label reveal">Resume</div>
+    <h2 class="section-title reveal">Full Resume</h2>
+    <p class="section-subtitle reveal">Detailed professional background — ready for review</p>
+    <div class="resume-wrapper reveal">
+      <div class="resume-doc" id="resumeDoc">
+        <div class="resume-header">
+          <h3>PAMIDI REDDY LAKSHMI</h3>
+          <div class="resume-contact-line">
+            <span>reddylakshmi2003@gmail.com</span> <span class="rsep">|</span>
+            <span>+91 6304559688</span> <span class="rsep">|</span>
+            <a href="https://linkedin.com/in/reddy-lakshmi-06502825a" target="_blank" rel="noopener">linkedin.com/in/reddy-lakshmi-06502825a</a> <span class="rsep">|</span>
+            <a href="https://github.com/reddylakshmi13" target="_blank" rel="noopener">github.com/reddylakshmi13</a>
+          </div>
+        </div>
+        <div class="resume-section">
+          <div class="resume-section-title">Professional Summary</div>
+          <p>Power BI Developer with hands-on traineeship experience building production dashboards, writing DAX measures, and modelling data using Star Schema. Skilled in Power BI Service publishing, RLS, and Power Query. Familiar with SAP BW, SAP Datasphere, and Business Data Fabric. B.Tech CSE (AI &amp; ML), CGPA 8.81 — seeking a full-time Business Intelligence role.</p>
+        </div>
+        <div class="resume-section">
+          <div class="resume-section-title">Technical Skills</div>
+          <div class="resume-skills-list">
+            <div class="resume-skill-group"><strong>Power BI &amp; DAX:</strong> Power BI Desktop &amp; Service, DAX Measures &amp; Calculated Columns, Power Query (M), KPI Dashboards, Drill-through, Bookmarks, Sync Slicers, RLS, Report Publishing</div>
+            <div class="resume-skill-group"><strong>Data Modelling:</strong> Star Schema, Dimensional Modelling, ETL Concepts, Data Cleaning &amp; Transformation, Data Validation</div>
+            <div class="resume-skill-group"><strong>SAP (Familiar):</strong> SAP BW Third-Party Integration, SAP Datasphere, SAP BDC (Business Data Cloud), Business Data Fabric</div>
+            <div class="resume-skill-group"><strong>SQL &amp; Tools:</strong> SQL Server, Advanced Excel (Pivot Tables, VLOOKUP, Charts), Joins, Aggregations, Data Cleaning</div>
+            <div class="resume-skill-group"><strong>Python &amp; Others:</strong> Pandas, NumPy, Matplotlib, Scikit-learn, EDA, Git, Jupyter Notebook, AWS (AI/ML), Snowflake (familiar)</div>
+          </div>
+        </div>
+        <div class="resume-section">
+          <div class="resume-section-title">Experience</div>
+          <div class="resume-entry">
+            <div class="resume-entry-header">Trainee Power BI Developer — Kadari Tech Solutions LLP, Visakhapatnam</div>
+            <div class="resume-entry-date">Sep 2025 – Jan 2026</div>
+            <ul>
+              <li>Built 3 production dashboards (targets vs. achievement, pipeline, conversion rates), reducing manual reporting work by ~30%.</li>
+              <li>Wrote 15+ DAX measures — rolling averages, YoY comparisons, dynamic filters — enabling leadership to self-serve performance data.</li>
+              <li>Modelled data using Star Schema; cleaned and transformed datasets in Power Query ensuring data reliability for stakeholders.</li>
+              <li>Set up Role-Level Security (RLS) per user role; connected reports to SQL Server and published to Power BI Service.</li>
+              <li>Collaborated with senior stakeholders to prioritise dashboard features and align BI outputs with business goals.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="resume-section">
+          <div class="resume-section-title">Projects</div>
+          <div class="resume-entry">
+            <div class="resume-entry-header">HR Workforce Analytics Dashboard</div>
+            <div class="resume-entry-sub">Power BI · DAX · Star Schema · RLS</div>
+            <ul>
+              <li>Built 10+ visuals with Star Schema and RLS, allowing HR managers to view only their department data — cut ad-hoc data requests by 40%.</li>
+              <li>Defined KPI requirements with stakeholders covering headcount, attrition trends, and tenure distribution.</li>
+            </ul>
+          </div>
+          <div class="resume-entry">
+            <div class="resume-entry-header">Social Media Performance Dashboard</div>
+            <div class="resume-entry-sub">Power BI · DAX · Power Query</div>
+            <ul>
+              <li>Tracked 8 engagement KPIs across 3 ad campaigns using DAX week-over-week trend measures — replaced manual Excel tracker, saving ~2 hrs/week.</li>
+            </ul>
+          </div>
+          <div class="resume-entry">
+            <div class="resume-entry-header">Sentiment Analysis on Social Media Posts</div>
+            <div class="resume-entry-sub">Python · Pandas · Scikit-learn · TF-IDF</div>
+            <ul>
+              <li>Performed EDA on 5,000+ posts, applied TF-IDF vectorisation, trained 3 classification models — best achieved 84% accuracy.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="resume-section">
+          <div class="resume-section-title">Education</div>
+          <div class="resume-entry">
+            <div class="resume-entry-header">B.Tech – CSE (AI &amp; ML) — Malla Reddy University, Hyderabad</div>
+            <div class="resume-entry-date">CGPA: 8.81/10 | May 2025</div>
+          </div>
+          <div class="resume-entry">
+            <div class="resume-entry-header">Intermediate – MPC (12th) — Narayana Junior College</div>
+            <div class="resume-entry-date">95.6% | 2021</div>
+          </div>
+        </div>
+        <div class="resume-section">
+          <div class="resume-section-title">Certifications &amp; Training</div>
+          <ul>
+            <li>AWS AI/ML Internship Certificate | Amazon Web Services | 2023</li>
+            <li>Deep Learning | NPTEL, IIT · AI Foundations | Infosys Springboard | 2024</li>
+            <li>Power BI Course (27+ sessions, ongoing) | Frontline Media</li>
+          </ul>
+        </div>
+        <div class="resume-section">
+          <div class="resume-section-title">Achievements &amp; Activities</div>
+          <ul>
+            <li>Published 2 end-to-end Power BI portfolio dashboards on GitHub showcasing dashboard development and data visualization skills.</li>
+            <li>Completed 27+ structured Power BI sessions covering Time Intelligence, DAX measures, and Star Schema modelling.</li>
+            <li>CGPA 8.81/10 throughout B.Tech CSE (AI & ML) · 95.6% in Intermediate (MPC) — consistent academic performance.</li>
+          </ul>
+        </div>
+        <div class="resume-footer">PDF version also available — use print to save as PDF</div>
+      </div>
+      <div class="resume-actions">
+        <button class="btn btn-primary" id="printResumeBtn">🖨 Print / Save as PDF</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" aria-label="Contact section">
+  <div class="container">
+    <div class="section-label reveal">Contact</div>
+    <h2 class="section-title reveal">Get In Touch</h2>
+    <p class="section-subtitle reveal">Open for BI Developer opportunities — let's connect</p>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <a href="mailto:reddylakshmi2003@gmail.com" class="contact-item">
+          <div class="ci-icon">✉</div>
+          <div><div class="ci-label">Email</div><div class="ci-value">reddylakshmi2003@gmail.com</div></div>
+        </a>
+        <a href="tel:+916304559688" class="contact-item">
+          <div class="ci-icon">📞</div>
+          <div><div class="ci-label">Phone</div><div class="ci-value">+91 6304559688</div></div>
+        </a>
+        <a href="https://linkedin.com/in/reddy-lakshmi-06502825a" target="_blank" rel="noopener noreferrer" class="contact-item">
+          <div class="ci-icon">🔗</div>
+          <div><div class="ci-label">LinkedIn</div><div class="ci-value">/in/reddy-lakshmi-06502825a</div></div>
+        </a>
+        <a href="https://github.com/reddylakshmi13" target="_blank" rel="noopener noreferrer" class="contact-item">
+          <div class="ci-icon">⌨</div>
+          <div><div class="ci-label">GitHub</div><div class="ci-value">github.com/reddylakshmi13</div></div>
+        </a>
+      </div>
+      <form class="contact-form reveal reveal-delay-1" id="contactForm" aria-label="Contact form">
+        <input type="text" placeholder="Your Name" aria-label="Your Name" required>
+        <input type="email" placeholder="Your Email" aria-label="Your Email" required>
+        <input type="text" placeholder="Subject" aria-label="Subject" required>
+        <textarea placeholder="Your Message" aria-label="Your Message" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 Pamidi Reddy Lakshmi. Crafted with precision.</p>
+  </div>
+</footer>
+</div>
+
+<script>
+(function(){
+'use strict';
+
+// === Particles ===
+const canvas = document.getElementById('particles-canvas');
+const ctx = canvas.getContext('2d');
+let particles = [];
+let mouseX = -1000, mouseY = -1000;
+
+function resizeCanvas(){
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+}
+resizeCanvas();
+window.addEventListener('resize', resizeCanvas);
+
+class Particle{
+  constructor(){this.reset()}
+  reset(){
+    this.x = Math.random() * canvas.width;
+    this.y = Math.random() * canvas.height;
+    this.size = Math.random() * 2 + 0.5;
+    this.speedX = (Math.random() - 0.5) * 0.6;
+    this.speedY = (Math.random() - 0.5) * 0.6;
+    this.opacity = Math.random() * 0.5 + 0.1;
+  }
+  update(){
+    this.x += this.speedX;
+    this.y += this.speedY;
+    const dx = mouseX - this.x;
+    const dy = mouseY - this.y;
+    const dist = Math.sqrt(dx * dx + dy * dy);
+    if(dist < 200){
+      const force = (200 - dist) / 200 * 0.3;
+      this.x -= dx / dist * force;
+      this.y -= dy / dist * force;
+    }
+    if(this.x < 0 || this.x > canvas.width || this.y < 0 || this.y > canvas.height){
+      this.reset();
+      if(this.x < 0) this.x = 0;
+      if(this.x > canvas.width) this.x = canvas.width;
+      if(this.y < 0) this.y = 0;
+      if(this.y > canvas.height) this.y = canvas.height;
+    }
+  }
+  draw(){
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+    ctx.fillStyle = 'rgba(108,92,231,' + this.opacity + ')';
+    ctx.fill();
+  }
+}
+
+const particleCount = Math.min(80, Math.floor(canvas.width * canvas.height / 12000));
+for(let i = 0; i < particleCount; i++) particles.push(new Particle());
+
+function drawConnections(){
+  for(let i = 0; i < particles.length; i++){
+    for(let j = i + 1; j < particles.length; j++){
+      const dx = particles[i].x - particles[j].x;
+      const dy = particles[i].y - particles[j].y;
+      const dist = Math.sqrt(dx * dx + dy * dy);
+      if(dist < 150){
+        const opacity = (1 - dist / 150) * 0.12;
+        ctx.beginPath();
+        ctx.moveTo(particles[i].x, particles[i].y);
+        ctx.lineTo(particles[j].x, particles[j].y);
+        ctx.strokeStyle = 'rgba(108,92,231,' + opacity + ')';
+        ctx.lineWidth = 0.6;
+        ctx.stroke();
+      }
+    }
+  }
+}
+
+function animateParticles(){
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  for(const p of particles){
+    p.update();
+    p.draw();
+  }
+  drawConnections();
+  requestAnimationFrame(animateParticles);
+}
+animateParticles();
+
+document.addEventListener('mousemove', function(e){
+  mouseX = e.clientX;
+  mouseY = e.clientY;
+});
+
+// === Typing Effect ===
+const typingEl = document.getElementById('typingText');
+const phrases = [
+  'Power BI Developer',
+  'Data Analyst',
+  'DAX Specialist',
+  'Dashboard Architect',
+  'Insights Engineer'
+];
+let phraseIdx = 0, charIdx = 0, isDeleting = false;
+let typingPaused = false;
+
+function typeEffect(){
+  if(typingPaused){setTimeout(typeEffect, 50); return}
+  const current = phrases[phraseIdx];
+  if(!isDeleting){
+    charIdx++;
+    typingEl.textContent = current.substring(0, charIdx);
+    if(charIdx === current.length){
+      typingPaused = true;
+      setTimeout(() => { typingPaused = false; isDeleting = true; typeEffect(); }, 2000);
+      return;
+    }
+    setTimeout(typeEffect, 80);
+  } else {
+    charIdx--;
+    typingEl.textContent = current.substring(0, charIdx);
+    if(charIdx === 0){
+      isDeleting = false;
+      phraseIdx = (phraseIdx + 1) % phrases.length;
+      setTimeout(typeEffect, 400);
+      return;
+    }
+    setTimeout(typeEffect, 40);
+  }
+}
+setTimeout(typeEffect, 800);
+
+// === Counters ===
+function initCounters(){
+  const counters = document.querySelectorAll('.counter');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        const el = entry.target;
+        const target = parseFloat(el.dataset.target);
+        const duration = 2000;
+        const isFloat = target % 1 !== 0;
+        const start = performance.now();
+        function update(now){
+          const progress = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          const val = eased * target;
+          el.textContent = isFloat ? val.toFixed(2) : Math.floor(val);
+          if(progress < 1) requestAnimationFrame(update);
+          else el.textContent = isFloat ? target.toFixed(2) : target;
+        }
+        requestAnimationFrame(update);
+        observer.unobserve(el);
+      }
+    });
+  }, { threshold: 0.3 });
+  counters.forEach(c => observer.observe(c));
+}
+
+// === Scroll Reveal ===
+function initReveal(){
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(r => observer.observe(r));
+}
+
+// === Nav scroll ===
+function initNav(){
+  const nav = document.getElementById('navbar');
+  let lastScroll = 0;
+  window.addEventListener('scroll', function(){
+    const scrollY = window.scrollY;
+    if(scrollY > 60) nav.classList.add('scrolled');
+    else nav.classList.remove('scrolled');
+    lastScroll = scrollY;
+  });
+
+  const navLinks = document.querySelectorAll('.nav-links a');
+  const sections = document.querySelectorAll('section[id]');
+  window.addEventListener('scroll', function(){
+    let current = '';
+    const scrollPos = window.scrollY + 120;
+    sections.forEach(section => {
+      const top = section.offsetTop;
+      const bottom = top + section.offsetHeight;
+      if(scrollPos >= top && scrollPos < bottom) current = section.id;
+    });
+    navLinks.forEach(link => {
+      link.classList.remove('active');
+      if(link.getAttribute('href') === '#' + current) link.classList.add('active');
+    });
+  });
+
+  document.getElementById('navToggle').addEventListener('click', function(){
+    const links = document.getElementById('navLinks');
+    const isOpen = links.classList.toggle('open');
+    this.classList.toggle('open');
+    this.setAttribute('aria-expanded', isOpen);
+  });
+
+  navLinks.forEach(link => {
+    link.addEventListener('click', function(){
+      document.getElementById('navLinks').classList.remove('open');
+      document.getElementById('navToggle').classList.remove('open');
+      document.getElementById('navToggle').setAttribute('aria-expanded', 'false');
+    });
+  });
+}
+
+// === Contact Form ===
+function initForm(){
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const btn = this.querySelector('button');
+    const orig = btn.textContent;
+    btn.textContent = '✓ Message Sent!';
+    btn.style.background = 'linear-gradient(135deg,#00cec9,#6c5ce7)';
+    setTimeout(() => {
+      btn.textContent = orig;
+      btn.style.background = '';
+      this.reset();
+    }, 3000);
+  });
+}
+
+// === Print Resume ===
+function printResumeBtn(){
+  var doc = document.getElementById('resumeDoc');
+  if(!doc) return;
+  var clone = doc.cloneNode(true);
+  clone.querySelector('.resume-footer') && (clone.querySelector('.resume-footer').style.display = 'none');
+  var style = document.createElement('style');
+  style.textContent = '*{margin:0;padding:0;box-sizing:border-box}body{font-family:Segoe UI,system-ui,sans-serif;color:#222;padding:40px;font-size:11pt;line-height:1.6}.resume-header h3{font-size:20pt;font-weight:800;letter-spacing:1px;color:#000;margin-bottom:4px}.resume-contact-line{font-size:9pt;color:#555;margin-bottom:24px;display:flex;flex-wrap:wrap;gap:4px}.resume-contact-line a{color:#005e5a;text-decoration:none}.rsep{color:#aaa;margin:0 6px}.resume-section{margin-bottom:16px}.resume-section-title{font-size:9pt;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#005e5a;border-bottom:1.5px solid #ddd;padding-bottom:4px;margin-bottom:8px}.resume-skills-list{display:flex;flex-direction:column;gap:3px}.resume-skill-group{font-size:9.5pt}.resume-entry{margin-bottom:10px}.resume-entry-header{font-weight:700;font-size:10pt;color:#000}.resume-entry-sub{font-size:9pt;color:#005e5a;margin-bottom:3px}.resume-entry-date{font-size:9pt;color:#666;margin-bottom:3px}ul{margin:4px 0 6px;padding-left:18px}li{margin-bottom:4px;font-size:9.5pt;color:#333}@page{margin:20mm 15mm}';
+  var win = window.open('','_blank');
+  if(!win){alert('Please allow pop-ups to print the resume.');return}
+  win.document.write('<!DOCTYPE html><html><head><title>Pamidi Reddy Lakshmi - Resume</title>');
+  win.document.write(style.outerHTML);
+  win.document.write('</head><body>');
+  win.document.write(clone.outerHTML);
+  win.document.write('</body></html>');
+  win.document.close();
+  setTimeout(function(){ win.focus(); win.print(); }, 300);
+}
+
+// === Smooth scroll offset ===
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function(e){
+    const href = this.getAttribute('href');
+    if(href === '#') return;
+    const target = document.querySelector(href);
+    if(target){
+      e.preventDefault();
+      const offset = 80;
+      const top = target.getBoundingClientRect().top + window.scrollY - offset;
+      window.scrollTo({ top, behavior: 'smooth' });
+    }
+  });
+});
+
+// === Init ===
+document.addEventListener('DOMContentLoaded', function(){
+  initCounters();
+  initReveal();
+  initNav();
+  initForm();
+  var printBtn = document.getElementById('printResumeBtn');
+  if(printBtn) printBtn.addEventListener('click', printResumeBtn);
+});
+
+})();
+</script>
+</body>
+</html>
