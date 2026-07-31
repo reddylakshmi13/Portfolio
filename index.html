@@ -268,6 +268,26 @@ nav.scrolled{background:rgba(6,6,14,0.85);backdrop-filter:blur(20px);-webkit-bac
 .edu-card .edu-detail{color:var(--text-muted);font-size:0.85rem;margin-top:4px}
 .edu-card .edu-year{color:var(--text-muted);font-size:0.8rem;margin-top:2px}
 /* Certifications */
+.featured-cert{
+  position:relative;
+  padding:32px 32px 28px;
+  margin-bottom:24px;
+  border:1px solid rgba(0,206,201,0.25);
+  background:linear-gradient(135deg,rgba(108,92,231,0.08),rgba(0,206,201,0.05));
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px
+}
+.featured-cert-badge{
+  position:absolute;top:-12px;left:32px;
+  background:var(--gradient);color:#fff;font-size:0.72rem;font-weight:700;
+  letter-spacing:0.5px;padding:5px 14px;border-radius:100px;
+  box-shadow:0 4px 14px rgba(108,92,231,0.35)
+}
+.featured-cert-body{display:flex;align-items:flex-start;gap:18px;flex:1;min-width:260px}
+.featured-cert-icon{font-size:2rem;flex-shrink:0;margin-top:2px}
+.featured-cert-title{font-size:1.05rem;font-weight:700;margin-bottom:4px}
+.featured-cert-org{color:var(--accent2);font-size:0.88rem;font-weight:600;margin-bottom:10px}
+.featured-cert-meta{display:flex;flex-wrap:wrap;gap:10px 18px;font-size:0.78rem;color:var(--text-muted)}
+.featured-cert-actions{display:flex;gap:12px;flex-wrap:wrap}
 .certs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
 .cert-card{padding:20px 24px;display:flex;align-items:center;gap:14px}
 .cert-card .cert-icon{font-size:1.3rem;flex-shrink:0}
@@ -481,8 +501,8 @@ footer{
     <div class="section-label reveal">About Me</div>
     <div class="about-grid">
       <div class="about-text reveal">
-        <p>Power BI Developer and Data Analyst with production-grade traineeship experience — DAX measures, data visualizations, Power BI Service publishing, and Star Schema modelling. Familiar with the SAP ecosystem including SAP BW integration, SAP Datasphere, SAP BDC, and Business Data Fabric.</p>
-        <p>Graduated with a B.Tech in CSE (AI & ML) with a CGPA of 8.81/10. Passionate about transforming raw data into actionable insights through compelling visual narratives and robust data models.</p>
+        <p>Power BI Developer and Data Analyst with production-grade traineeship experience and a completed, certified Power BI &amp; SQL program. Hands-on with Power BI, SQL, DAX, Power Query, data modelling (Star Schema), ETL, Power BI Service, Row-Level Security (RLS), KPI development, dashboard design, data visualization, and business intelligence reporting. Familiar with the SAP ecosystem including SAP BW integration, SAP Datasphere, SAP BDC, and Business Data Fabric.</p>
+        <p>Graduated with a B.Tech in CSE (AI &amp; ML) with a CGPA of 8.81/10. Passionate about transforming raw data into actionable insights through compelling visual narratives and robust data models.</p>
       </div>
       <div class="about-counters reveal reveal-delay-2">
         <div class="counter-card"><div class="counter-number"><span class="counter" data-target="3">0</span></div><div class="counter-label">Dashboards Published</div></div>
@@ -656,6 +676,28 @@ footer{
     <div class="section-label reveal">Certifications</div>
     <h2 class="section-title reveal">Licenses &amp; Training</h2>
     <p class="section-subtitle reveal">Continuous learning across AI, deep learning, and Power BI</p>
+
+    <div class="glass-card featured-cert reveal">
+      <div class="featured-cert-badge">✓ Verified</div>
+      <div class="featured-cert-body">
+        <div class="featured-cert-icon">📊</div>
+        <div class="featured-cert-info">
+          <div class="featured-cert-title">Power BI &amp; SQL — Certificate of Completion</div>
+          <div class="featured-cert-org">Frontlines Edutech Private Limited (FLM)</div>
+          <div class="featured-cert-meta">
+            <span>Mode: Online</span>
+            <span>Completed: 27 Jul 2026</span>
+            <span>Issued: 27 Jul 2026</span>
+            <span>Certificate ID: QUE98I3L</span>
+          </div>
+        </div>
+      </div>
+      <div class="featured-cert-actions">
+        <a href="assets/certificate-powerbi-sql.png" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Preview Certificate</a>
+        <a href="assets/certificate-powerbi-sql.png" download class="btn btn-secondary">Download</a>
+      </div>
+    </div>
+
     <div class="certs-grid">
       <div class="glass-card cert-card reveal">
         <div class="cert-icon">☁️</div>
@@ -668,10 +710,6 @@ footer{
       <div class="glass-card cert-card reveal reveal-delay-2">
         <div class="cert-icon">🤖</div>
         <div><div class="cert-title">AI Foundations</div><div class="cert-by">Infosys Springboard – 2024</div></div>
-      </div>
-      <div class="glass-card cert-card reveal reveal-delay-3">
-        <div class="cert-icon">📈</div>
-        <div><div class="cert-title">Power BI Course (27+ sessions, ongoing)</div><div class="cert-by">Frontline Media</div></div>
       </div>
     </div>
   </div>
@@ -690,7 +728,7 @@ footer{
       </div>
       <div class="glass-card achievement-card reveal reveal-delay-1">
         <div class="ach-icon">🎓</div>
-        <p>Completed 27+ structured Power BI sessions covering Time Intelligence, DAX measures, and Star Schema modelling.</p>
+        <p>Successfully completed an industry-oriented Power BI &amp; SQL certification program (Frontlines Edutech Pvt. Ltd.), covering DAX, Power Query, Star Schema modelling, and Power BI Service — applied directly in multiple real-world dashboards and analytics projects.</p>
       </div>
       <div class="glass-card achievement-card reveal reveal-delay-2">
         <div class="ach-icon">⭐</div>
@@ -719,7 +757,7 @@ footer{
         </div>
         <div class="resume-section">
           <div class="resume-section-title">Professional Summary</div>
-          <p>Power BI Developer with hands-on traineeship experience building production dashboards, writing DAX measures, and modelling data using Star Schema. Skilled in Power BI Service publishing, RLS, and Power Query. Familiar with SAP BW, SAP Datasphere, and Business Data Fabric. B.Tech CSE (AI &amp; ML), CGPA 8.81 — seeking a full-time Business Intelligence role.</p>
+          <p>Power BI Developer with hands-on traineeship experience and a completed, certified Power BI &amp; SQL program — building production dashboards, writing DAX measures, and modelling data using Star Schema. Skilled in Power BI Service publishing, RLS, and Power Query. Familiar with SAP BW, SAP Datasphere, and Business Data Fabric. B.Tech CSE (AI &amp; ML), CGPA 8.81 — seeking a full-time Business Intelligence role.</p>
         </div>
         <div class="resume-section">
           <div class="resume-section-title">Technical Skills</div>
@@ -784,16 +822,16 @@ footer{
         <div class="resume-section">
           <div class="resume-section-title">Certifications &amp; Training</div>
           <ul>
+            <li>Power BI &amp; SQL — Certificate of Completion | Frontlines Edutech Private Limited (FLM) | Completed 27 Jul 2026 | Certificate ID: QUE98I3L</li>
             <li>AWS AI/ML Internship Certificate | Amazon Web Services | 2023</li>
             <li>Deep Learning | NPTEL, IIT · AI Foundations | Infosys Springboard | 2024</li>
-            <li>Power BI Course (27+ sessions, ongoing) | Frontline Media</li>
           </ul>
         </div>
         <div class="resume-section">
           <div class="resume-section-title">Achievements &amp; Activities</div>
           <ul>
             <li>Published 2 end-to-end Power BI portfolio dashboards on GitHub showcasing dashboard development and data visualization skills.</li>
-            <li>Completed 27+ structured Power BI sessions covering Time Intelligence, DAX measures, and Star Schema modelling.</li>
+            <li>Successfully completed an industry-oriented Power BI &amp; SQL certification program covering DAX, Power Query, and Star Schema modelling — applied in multiple real-world dashboards.</li>
             <li>CGPA 8.81/10 throughout B.Tech CSE (AI & ML) · 95.6% in Intermediate (MPC) — consistent academic performance.</li>
           </ul>
         </div>
